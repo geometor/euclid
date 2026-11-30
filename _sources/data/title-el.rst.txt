@@ -51,6 +51,6 @@
 -------------------
 
 * :doc:`concordance`
-* :doc:`bibliography`
+* :doc:`/bibliography/index`
 * :doc:`people/index`
 * :doc:`glossary`

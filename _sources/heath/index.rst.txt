@@ -51,6 +51,5 @@ Scholarly Apparatus
 .. toctree::
    :maxdepth: 1
 
-   bibliography
    people/index
    glossary
