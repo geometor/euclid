@@ -14,6 +14,9 @@
 :folio: Menge 234–256, 2–4
 :tracks: English: index | Greek: title-el
 :excerpt: Euclid's foundational treatise of the Ancient Treasury of Analysis (Δεδομένα) establishing functional geometric determinacy across Definitions 1–15 and Propositions 1–94, prefaced by Marinus of Neapolis.
+:kicker: Bilingual Edition · Menge 1896 & Simson 1806 · 15 Definitions · 94 Propositions
+:description: Euclid's companion treatise to the Elements and the gateway to the ancient Treasury of Analysis, establishing when magnitudes, ratios, angles.
+:card_image: _static/figures/data_08_functional_dag.svg
 
 .. _euclid-data-codex:
 
