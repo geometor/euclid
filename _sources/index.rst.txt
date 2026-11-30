@@ -17,45 +17,13 @@ Euclid of Alexandria
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
+.. card:: heath/index
+   :layout: hero
+   :highlights: Volume I <heath/volume_I/index>, Book I · Prop. 1 <heath/volume_I/book_i/propositions/01/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: heath/volume_I/book_i/propositions/47/0363.g1.svg
-         :alt: Euclid Book I, Proposition 47 — The Pythagorean Theorem
-         :target: heath/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Heath Critical Edition · 1926 · 3 Volumes · 13 Books
-
-      **The Thirteen Books of Euclid's Elements** — Translated from J. L. Heiberg's critical Greek text with extensive historical introduction and mathematical commentary by Sir Thomas Little Heath, spanning plane geometry, proportion, number theory, incommensurables, and solid polyhedra across **831 calibrated diagrams**.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Elements → <heath/index>`
-         * :doc:`Start at Volume I → <heath/volume_I/index>`
-         * :doc:`Book I, Prop. 1 → <heath/volume_I/book_i/propositions/01/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: _static/figures/data_08_functional_dag.svg
-         :alt: Functional Dependency Architecture of Euclid's Data
-         :target: data/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Bilingual Edition · Menge 1896 & Simson 1806 · 15 Definitions · 94 Propositions
-
-      **Euclid's Data (Δεδομένα)** — Euclid's companion treatise to the *Elements* and the gateway to the ancient *Treasury of Analysis*, establishing when magnitudes, ratios, angles, and positions are uniquely determined—prefaced by Marinus of Neapolis's *Protheoria*.
-
-      .. container:: home-actions
-
-         * :doc:`Open Euclid's Data → <data/index>`
-         * :doc:`Read the Protheoria → <data/protheoria/index>`
-         * :doc:`Explore Definitions → <data/definitions/index>`
+.. card:: data/index
+   :layout: hero
+   :highlights: the Protheoria <data/protheoria/index>, Definitions <data/definitions/index>
 
 Key Features
 ------------

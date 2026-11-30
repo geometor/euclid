@@ -14,6 +14,9 @@
 :featured_image: volume_I/book_i/propositions/01/0255.g1.svg
 :featured_image_alt: Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line
 :excerpt: The thirteen books of plane geometry, proportion, number theory, incommensurable magnitudes, and the five regular polyhedra, translated from Heiberg's Greek text with commentary by Sir Thomas Little Heath.
+:kicker: Heath Critical Edition · 1926 · 3 Volumes · 13 Books
+:description: Translated from J. L. Heiberg's critical Greek text with extensive historical introduction and mathematical commentary by Sir Thomas Little Heath, spanning plane geometry, proportion, number…
+:card_image: heath/volume_I/book_i/propositions/47/0363.g1.svg
 
 .. _heath-edition:
 
