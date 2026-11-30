@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Prosopographical directory of Euclid, Heiberg, Heath, Marinus, Menge, and Simson
-      * :doc:`Bibliography <bibliography>` — Critical Greek texts, translations, and scholarly editions
+      * :doc:`Bibliography </bibliography/index>` — Critical Greek texts, translations, and scholarly editions
       * :doc:`Data Concordance <data/concordance>` & :doc:`Glossary <heath/glossary>` — Cross-edition numbering and technical Greek terms
 
    .. container:: home-col
@@ -76,7 +76,7 @@ Reference & Project
    heath/index
    data/index
    people/index
-   bibliography
+   bibliography/index
    about/index
    usage/index
    log/index

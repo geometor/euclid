@@ -64,7 +64,6 @@ Scholarly Apparatus
    :maxdepth: 1
 
    concordance
-   bibliography
    people/index
    glossary
 
