@@ -1,0 +1,100 @@
+geometor.euclid.assemble
+========================
+
+.. py:module:: geometor.euclid.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic folio-layer audit and collection assembly for GEOMETOR Euclid (Heath Edition).
+
+   Preserves the native three-volume archival directory hierarchy under
+   ``resources/heath/`` (``volume_I/``, ``volume_II/``, ``volume_III/``, 1,438 scans
+   across 550 canonical folio stems) while auditing full folio-layer completeness via
+   ``resources/heath/structure_map.json`` and deterministically synchronizing the
+   declarative Book Codex ``.. collection::`` containers under ``docsrc/heath/``.
+
+   Usage::
+
+       python -m geometor.euclid.assemble --check
+       python -m geometor.euclid.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.euclid.assemble.EDITION_SLUG
+   geometor.euclid.assemble.VOLUMES
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.euclid.assemble.default_repo_root
+   geometor.euclid.assemble.audit_three_volume_inventory
+   geometor.euclid.assemble.discover_heath_units
+   geometor.euclid.assemble.assemble_edition
+   geometor.euclid.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'heath'
+
+
+.. py:data:: VOLUMES
+   :type:  tuple[str, ...]
+   :value: ('volume_I', 'volume_II', 'volume_III')
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/euclid`` repository.
+
+
+.. py:function:: audit_three_volume_inventory(edition_dir: pathlib.Path, structure_map: dict[str, object]) -> dict[str, object]
+
+   Verify full three-volume scan parity against ``structure_map.json['volumes']``.
+
+   :param edition_dir: Path to ``resources/heath``.
+   :param structure_map: Parsed JSON dictionary from ``resources/heath/structure_map.json``.
+
+   :returns: Dictionary reporting per-volume scan counts, missing or unmapped paths, and ``ok`` flag.
+
+
+.. py:function:: discover_heath_units(book_dir: pathlib.Path) -> list[dict[str, object]]
+
+   Return ordered compiled unit records under ``docsrc/heath/``.
+
+   :param book_dir: Path to ``docsrc/heath``.
+
+   :returns: List of unit dictionaries recording relative path and presence of ``summary.rst``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, notes_only: bool = False) -> dict[str, object]
+
+   Audit ``resources/heath/`` and sync declarative Book Codex containers.
+
+   :param repo_root: Repository root path (defaults to the ``geometor/euclid`` root).
+   :param write: When ``True``, write updated collection container pages to disk; when
+                 ``False``, run in check mode and report any container or inventory drift.
+   :param notes_only: Accepted for ``publish assemble --notes-only`` compatibility.
+
+   :returns: Structured JSON-safe summary dictionary consumed by ``publish assemble``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for ``python -m geometor.euclid.assemble``.
+
+   :param argv: Optional command-line argument list.
+
+   :returns: Zero exit code on success, non-zero on audit or drift failure.
+
+

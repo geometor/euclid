@@ -7,6 +7,7 @@
 :folio: 0369
 :page: 365
 :pages: 365, 366, 367, 368
+:excerpt: Heath's historical note tracing the method of exhaustion from Antiphon, Bryson, and Hippocrates of Chios to Eudoxus of Cnidus and Archimedes's Method.
 
 .. _XII.intro:
 

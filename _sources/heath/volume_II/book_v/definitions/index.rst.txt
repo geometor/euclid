@@ -8,6 +8,7 @@
 :page: 113
 :pages: 113, 114, 115
 :dependencies: V.def.1, V.def.2, V.def.3, V.def.5, V.def.6, V.def.11
+:excerpt: Eudoxus's eighteen Book V definitions establishing ratio, equal ratios via equimultiples (V.def.5), greater ratio, duplicate and triplicate ratios, and ratio transformations.
 
 .. _V.def:
 

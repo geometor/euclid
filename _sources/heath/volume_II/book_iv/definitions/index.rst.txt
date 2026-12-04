@@ -8,6 +8,7 @@
 :page: 78
 :pages: 78
 :dependencies: I.def.3, I.def.4, I.def.8, I.def.14, I.def.15, I.def.19
+:excerpt: Euclid's seven Book IV definitions specifying what it means for rectilinear figures and circles to be inscribed in, circumscribed about, or fitted into one another.
 
 .. _IV.def:
 

@@ -6,6 +6,7 @@
 :pages: v, vi, vii, viii, ix, x
 :folio: 0007
 :page: v
+:excerpt: Sir Thomas L. Heath's prefaces to the first (1908) and second revised (1926) Cambridge editions outlining his fidelity to Heiberg's Greek text and scholarly commentary apparatus.
 
 .. _VolI.preface:
 

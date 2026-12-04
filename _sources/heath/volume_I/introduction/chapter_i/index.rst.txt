@@ -7,6 +7,7 @@
 :folio: 0015
 :page: 1
 :pages: 1, 2, 3, 4, 5, 6
+:excerpt: Historical testimonies concerning Euclid's life at Alexandria under Ptolemy I, his relation to Plato's Academy, and the ancient anecdotes preserved by Proclus, Pappus, and Stobaeus.
 
 .. _Intro.I:
 

@@ -1,0 +1,337 @@
+geometor.euclid.data_codex
+==========================
+
+.. py:module:: geometor.euclid.data_codex
+
+.. autoapi-nested-parse::
+
+   Concordance loader, validator, and functional DAG query helpers for Euclid's *Data*.
+
+   Provides stdlib-only typed structures and validation utilities over the static
+   JSON apparatus in ``resources/data/`` (``concordance.json``, ``citations.json``,
+   ``persons.json``, ``glossary.json``, and ``enunciations.json``).
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   geometor.euclid.data_codex.DataDefinitionEntry
+   geometor.euclid.data_codex.DataPropositionEntry
+   geometor.euclid.data_codex.DataConcordance
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.euclid.data_codex.default_data_resources_dir
+   geometor.euclid.data_codex.load_data_concordance
+   geometor.euclid.data_codex.load_data_apparatus
+   geometor.euclid.data_codex.validate_data_concordance
+   geometor.euclid.data_codex.propositions_by_unit
+   geometor.euclid.data_codex.propositions_citing_elements
+   geometor.euclid.data_codex.build_data_dependency_dag
+
+
+Module Contents
+---------------
+
+.. py:class:: DataDefinitionEntry
+
+   Structured record for one of the 15 Definitions of Euclid's *Data*.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+      Canonical identifier (``D.def.1`` through ``D.def.15``).
+
+
+   .. py:attribute:: number
+      :type:  int
+
+      Sequential integer index (1 through 15).
+
+
+   .. py:attribute:: greek_numeral
+      :type:  str
+
+      Milesian Greek numeral header in Menge (1896).
+
+
+   .. py:attribute:: menge_page
+      :type:  int
+
+      Page number in Menge's 1896 Teubner edition.
+
+
+   .. py:attribute:: simson_id
+      :type:  str
+
+      Corresponding definition identifier in Simson (1762/1806).
+
+
+   .. py:attribute:: authentic
+      :type:  bool
+
+      Whether Menge prints the definition outside editorial brackets.
+
+
+   .. py:attribute:: category
+      :type:  str
+
+      Epistemic/geometric category of givenness.
+
+
+   .. py:attribute:: greek_text
+      :type:  str
+
+      Polytonic Greek text from Menge (1896).
+
+
+   .. py:attribute:: english_text
+      :type:  str
+
+      Public-domain / literal English translation.
+
+
+   .. py:attribute:: functional_form
+      :type:  str
+
+      Algebraic or constructive predicate specification.
+
+
+.. py:class:: DataPropositionEntry
+
+   Structured record for one of the 94 Propositions of Euclid's *Data*.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+      Canonical identifier (``D.1`` through ``D.94``).
+
+
+   .. py:attribute:: number
+      :type:  int
+
+      Sequential integer index in Menge (1896) (1 through 94).
+
+
+   .. py:attribute:: greek_numeral
+      :type:  str
+
+      Milesian Greek numeral header in Menge (1896).
+
+
+   .. py:attribute:: unit
+      :type:  int
+
+      Thematic unit number (1 through 6).
+
+
+   .. py:attribute:: unit_slug
+      :type:  str
+
+      Directory slug in ``docsrc/data/``.
+
+
+   .. py:attribute:: menge_page
+      :type:  int
+
+      Starting page in Menge's 1896 Teubner edition.
+
+
+   .. py:attribute:: simson_id
+      :type:  str
+
+      Corresponding proposition identifier in Simson (1762/1806).
+
+
+   .. py:attribute:: greek_enunciation
+      :type:  str
+
+      Polytonic Greek enunciation from Menge (1896).
+
+
+   .. py:attribute:: english_enunciation
+      :type:  str
+
+      Public-domain / literal English enunciation.
+
+
+   .. py:attribute:: given
+      :type:  tuple[str, ...]
+
+      Tuple of typed input hypotheses.
+
+
+   .. py:attribute:: determined
+      :type:  tuple[str, ...]
+
+      Tuple of typed output determinations.
+
+
+   .. py:attribute:: functional_signature
+      :type:  str
+
+      Compact ``Given(...) -> Determined(...)`` signature.
+
+
+   .. py:attribute:: data_deps
+      :type:  tuple[str, ...]
+
+      Tuple of internal *Data* dependencies (``D.def.*``, ``D.*``).
+
+
+   .. py:attribute:: elements_deps
+      :type:  tuple[str, ...]
+
+      Tuple of *Elements* dependencies (``I.1``–``VI.33``, etc.).
+
+
+   .. py:attribute:: g_index_deps
+      :type:  tuple[str, ...]
+
+      Tuple of ``geometor/elements`` G-Index identifiers.
+
+
+   .. py:attribute:: pappus_refs
+      :type:  tuple[str, ...]
+
+      Tuple of cross-references to Pappus's *Synagoge* Book VII.
+
+
+   .. py:attribute:: petersen_methods
+      :type:  tuple[str, ...]
+
+      Tuple of Julius Petersen locus/transformation tags.
+
+
+   .. py:attribute:: altshiller_court_refs
+      :type:  tuple[str, ...]
+
+      Tuple of Nathan Altshiller-Court *College Geometry* loci.
+
+
+   .. py:attribute:: computational_primitive
+      :type:  str
+
+      Modern ``geometor.model`` / solver interpretation.
+
+
+.. py:class:: DataConcordance
+
+   Complete parsed concordance for Euclid's *Data* (*Δεδομένα*).
+
+
+   .. py:attribute:: title
+      :type:  str
+
+      English title of the codex.
+
+
+   .. py:attribute:: greek_title
+      :type:  str
+
+      Polytonic Greek title of the treatise.
+
+
+   .. py:attribute:: edition_greek
+      :type:  str
+
+      Bibliographic description of the Greek base text.
+
+
+   .. py:attribute:: edition_english
+      :type:  str
+
+      Bibliographic description of the English translation track.
+
+
+   .. py:attribute:: units
+      :type:  tuple[dict[str, Any], ...]
+
+      Tuple of unit metadata dictionaries (Units 0 through 6).
+
+
+   .. py:attribute:: definitions
+      :type:  tuple[DataDefinitionEntry, ...]
+
+      Tuple of all 15 ``DataDefinitionEntry`` records.
+
+
+   .. py:attribute:: propositions
+      :type:  tuple[DataPropositionEntry, ...]
+
+      Tuple of all 94 ``DataPropositionEntry`` records.
+
+
+.. py:function:: default_data_resources_dir() -> pathlib.Path
+
+   Return the canonical ``resources/data`` directory inside ``geometor.euclid``.
+
+   :returns: Absolute ``Path`` to ``<repo_root>/resources/data``.
+
+
+.. py:function:: load_data_concordance(resources_dir: pathlib.Path | None = None) -> DataConcordance
+
+   Load and parse ``concordance.json`` into typed ``DataConcordance`` records.
+
+   :param resources_dir: Optional override directory containing ``concordance.json``.
+
+   :returns: Parsed ``DataConcordance`` instance.
+
+
+.. py:function:: load_data_apparatus(resources_dir: pathlib.Path | None = None) -> dict[str, dict[str, Any]]
+
+   Load the four scholarly apparatus JSON registries for ``docsrc/data/``.
+
+   :param resources_dir: Optional override directory containing the JSON registries.
+
+   :returns: Mapping with keys ``citations``, ``persons``, ``glossary``, and ``enunciations``.
+
+
+.. py:function:: validate_data_concordance(concordance: DataConcordance) -> list[str]
+
+   Validate completeness, sequential numbering, and internal DAG acyclicity.
+
+   :param concordance: Parsed ``DataConcordance`` object to inspect.
+
+   :returns: List of validation error messages (empty list when 100% valid).
+
+
+.. py:function:: propositions_by_unit(concordance: DataConcordance, unit: int) -> list[DataPropositionEntry]
+
+   Return all propositions belonging to a given thematic unit (1 through 6).
+
+   :param concordance: Parsed ``DataConcordance`` instance.
+   :param unit: Thematic unit index (1 through 6).
+
+   :returns: Ordered list of ``DataPropositionEntry`` records in ``unit``.
+
+
+.. py:function:: propositions_citing_elements(concordance: DataConcordance, element_id: str) -> list[DataPropositionEntry]
+
+   Find all *Data* propositions whose synthetic proof invokes ``element_id``.
+
+   :param concordance: Parsed ``DataConcordance`` instance.
+   :param element_id: Canonical *Elements* target such as ``"I.4"`` or ``"VI.28"``.
+
+   :returns: Ordered list of matching ``DataPropositionEntry`` records.
+
+
+.. py:function:: build_data_dependency_dag(concordance: DataConcordance) -> dict[str, tuple[str, ...]]
+
+   Build an adjacency mapping from each *Data* node to its internal *Data* prerequisites.
+
+   :param concordance: Parsed ``DataConcordance`` instance.
+
+   :returns: Dictionary mapping ``D.def.1``..``D.def.15`` and ``D.1``..``D.94`` to
+             their direct *Data* prerequisite identifiers.
+
+

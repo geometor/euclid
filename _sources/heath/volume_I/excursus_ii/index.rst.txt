@@ -6,6 +6,7 @@
 :folio: 0429
 :page: 415
 :pages: 415, 416, 417, 418
+:excerpt: Historical survey of traditional nicknames for Euclidean propositions including the Pons Asinorum (I.5), Bride's Chair and Windmill (I.47), and the Peacock's Tail.
 
 .. _VolI.excursus.II:
 

@@ -7,6 +7,7 @@
 :folio: 0089
 :page: 75
 :pages: 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90
+:excerpt: Transmission of the Elements in the Islamic world through al-Hajjaj, Ishaq ibn Hunain, Thabit ibn Qurra, an-Nairizi, al-Khwarizmi, and Nasir al-Din al-Tusi.
 
 .. _Intro.VII:
 

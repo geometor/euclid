@@ -3,6 +3,7 @@
 :nav_title: People
 :breadcrumb_title: People
 
+.. _data-persons:
 .. _persons:
 
 People

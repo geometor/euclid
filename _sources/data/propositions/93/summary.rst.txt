@@ -7,7 +7,7 @@
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 Proposition 93 [ϙγ΄ · Prop. Prop. XCVII (cf. Prop. XCVIII [Stanhope])] — Analytical Summary
-=========================================================================================
+===========================================================================================
 
 * **Canonical ID**: :ref:`D.93 <D.93>`
 * **Simson Identifier**: Prop. XCVII (cf. Prop. XCVIII [Stanhope])
@@ -19,4 +19,3 @@ Computational Primitives (geometor.model)
 -----------------------------------------
 
 * :ref:`D.93 <D.93>` (*Prop. XCVII (cf. Prop. XCVIII [Stanhope])*): Masterpiece of Data: chords BC and BD = DC are given (`D.87`); `VI.3` + `V.12` + `△ACE ~ △ADB ~ △BDE` yield (AB+AC):AD = BC:BD and (AB+AC)*ED = BC*BD!
-

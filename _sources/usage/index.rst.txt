@@ -30,3 +30,11 @@ Search & Tags
 
 * **Full-Text Search**: Use the sidebar search box (or press ``/``) to search across titles, propositions, apparatus entries, and commentary.
 * **Cross-References & Tags**: Click inline ``:person:``, ``:term:``, ``:cite:``, and geometric entity links to inspect definitions, biographical records, and cross-corpus citations.
+
+Editorial Guides
+----------------
+
+.. toctree::
+   :maxdepth: 1
+
+   transcription_guide

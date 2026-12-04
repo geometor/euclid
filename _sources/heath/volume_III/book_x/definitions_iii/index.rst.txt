@@ -8,6 +8,7 @@
 :page: 177
 :pages: 177
 :dependencies: I.def.4, I.def.22, X.def.1, X.def.3
+:excerpt: Euclid's third set of Book X definitions classifying the six species of apotome (subtractive irrational) straight lines dual to the six binomials.
 
 .. _X.def.iii:
 

@@ -9,7 +9,7 @@
 :bibliography_label: Βιβλιογραφία
 :glossary_label: Γλωσσάριον
 :folio: Menge 234–256, 2–4
-:tracks: English: index | Greek: title-el
+:tracks: English: index | Greek: title-el | Summary: summary
 
 .. _euclid-data-title-el:
 
@@ -52,5 +52,5 @@
 
 * :doc:`concordance`
 * :doc:`/bibliography/index`
-* :doc:`people/index`
+* :doc:`People </people/index>`
 * :doc:`glossary`

@@ -7,6 +7,7 @@
 :folio: 0021
 :page: 7
 :pages: 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18
+:excerpt: Survey of Euclid's treatises beyond the Elements: the Data, On Divisions of Figures, Pseudaria, Porisms, Surface-Loci, Conics, Phaenomena, Optics, and Elements of Music.
 
 .. _Intro.II:
 

@@ -7,6 +7,7 @@
 :folio: 0169
 :page: 155
 :pages: 155
+:excerpt: The five general axioms of magnitude equality, addition, subtraction, geometric congruence by superposition, and the whole-part ordering principle.
 
 .. _I.cn:
 

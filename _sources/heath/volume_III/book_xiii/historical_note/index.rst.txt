@@ -7,6 +7,7 @@
 :folio: 0442
 :page: 438
 :pages: 438, 439
+:excerpt: Heath's historical note on the Pythagorean and Theaetetean origins of the five regular (Platonic) solids and their role in Plato's Timaeus.
 
 .. _XIII.intro:
 

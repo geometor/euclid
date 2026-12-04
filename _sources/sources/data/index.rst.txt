@@ -35,4 +35,4 @@ Specimen Pages
 Witnesses & Apparatus
 ---------------------
 
-Shared omnibus witnesses for this work are listed in the repository :doc:`Sources Hub </sources/index>`; works cited within the text appear in :doc:`Bibliography </bibliography/index>`, and downstream mappings in :doc:`Concordance </concordance/index>`.
+Shared omnibus witnesses for this work are listed in the repository :doc:`Sources Hub </sources/index>`; works cited within the text appear in :doc:`Bibliography </bibliography/index>`, and downstream mappings in :doc:`Concordance </data/concordance>`.

@@ -7,6 +7,7 @@
 :folio: 0060
 :page: 46
 :pages: 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63
+:excerpt: Textual criticism of the Greek manuscripts of the Elements, Heiberg's identification of the pre-Theonine Vatican MS. P (Vat. gr. 190), and Theon of Alexandria's fourth-century recension.
 
 .. _Intro.V:
 

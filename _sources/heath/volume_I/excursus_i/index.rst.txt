@@ -6,6 +6,7 @@
 :folio: 0425
 :page: 411
 :pages: 411, 412, 413, 414
+:excerpt: Heath's historical excursus evaluating ancient evidence for the mathematical discoveries of Pythagoras and the early Pythagorean school.
 
 .. _VolI.excursus.I:
 
