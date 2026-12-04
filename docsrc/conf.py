@@ -23,8 +23,21 @@ repo_name = "euclid"
 setup_globals(org, org_name, repo, repo_name)
 site_title = "Euclid of Alexandria"
 
+_REPO_ROOT = Path(__file__).resolve().parents[1]
+autoapi_dirs = [str((_REPO_ROOT / "src" / "geometor").resolve())]
+autoapi_add_toctree_entry = False
+napoleon_use_ivar = True
+for _excl in (
+    "intro.rst",
+    "modules/api/index.rst",
+    "modules/api/geometor/index.rst",
+    "modules/api/geometor/euclid/index.rst",
+):
+    if _excl not in exclude_patterns:
+        exclude_patterns.append(_excl)
+
 if "geometor.euclid.sphinx_ext" not in extensions:
     extensions.append("geometor.euclid.sphinx_ext")
 register_greek_book_track()
-configure_local_intersphinx(intersphinx_mapping, Path(__file__).resolve().parents[1])
+configure_local_intersphinx(intersphinx_mapping, _REPO_ROOT)
 

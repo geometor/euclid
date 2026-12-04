@@ -7,7 +7,7 @@
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
 
 Proposition 93 [ϙγ΄ · Prop. Prop. XCVII (cf. Prop. XCVIII [Stanhope])] — Philological Notes
-========================================================================================
+===========================================================================================
 
 Cross-Corpus Concordance
 ------------------------
@@ -20,4 +20,3 @@ Textual & Critical Apparatus
 * **Critical Edition**: :person:`Heinrich Menge <menge>` (*Euclidis Opera Omnia*, Vol. VI, Leipzig: B. G. Teubner, 1896, pp. 178ff).
 * **Critical Reconstruction**: :person:`Robert Simson <simson>` (Glasgow 1762 / London 1806, Prop. XCVII (cf. Prop. XCVIII [Stanhope])).
 * **Elements Causal Flow**: Synthesizes 7 foundational theorems from the *Elements* with internal *Data* lemmas.
-

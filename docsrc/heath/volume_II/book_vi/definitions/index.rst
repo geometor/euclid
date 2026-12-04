@@ -8,6 +8,7 @@
 :page: 188
 :pages: 188
 :dependencies: I.def.2, I.def.8, I.def.10, I.def.14, V.def.6
+:excerpt: Euclid's Book VI definitions of similar rectilinear figures, reciprocally related figures, division of a straight line in extreme and mean ratio (golden section), and altitude.
 
 .. _VI.def:
 

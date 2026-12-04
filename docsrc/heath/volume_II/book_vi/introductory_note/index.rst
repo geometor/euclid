@@ -7,6 +7,7 @@
 :folio: 0193
 :page: 187
 :pages: 187
+:excerpt: Heath's introductory note explaining how Book VI applies Eudoxus's abstract theory of proportion from Book V to plane rectilinear figures and similarity.
 
 .. _VI.intro:
 

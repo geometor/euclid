@@ -390,6 +390,7 @@ def cmd_xml(args: argparse.Namespace) -> None:
 
 
 def main() -> None:
+    """Run the CLI entry point for Euclid graphic detection, cropping, and XML lookup."""
     parser = argparse.ArgumentParser(
         description="Euclid Graphic & XML Helper Tools (Two-Step JSON-Driven Extraction)"
     )

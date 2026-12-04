@@ -8,6 +8,7 @@
 :page: 255
 :pages: 255, 256, 257, 258, 259
 :dependencies: X.72, X.108
+:excerpt: Heath's note on ancient extensions of Euclid's theory of irrationals by Apollonius (unordered irrationals) and Arabic commentators preserved through Woepcke's edition of Pappus.
 
 .. _X.ancient_extensions:
 
@@ -277,4 +278,3 @@ As :person:`Woepcke <woepcke>` remarks, the idea is the formation of the success
 .. math::
 
    \{(\sqrt{a} - \sqrt{b}) - \sqrt{c}\} - \sqrt{d}\text{, etc.}
-

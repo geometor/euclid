@@ -8,6 +8,7 @@
 :page: 153
 :pages: 153, 154
 :dependencies: I.def.1, I.def.2, I.def.3, I.def.4, I.def.5, I.def.6, I.def.7, I.def.8, I.def.10, I.def.11, I.def.12, I.def.13, I.def.14, I.def.15, I.def.16, I.def.17, I.def.19, I.def.20
+:excerpt: Euclid's twenty-three Book I definitions introducing point, line, straight line, surface, plane angle, perpendicular, circle, triangle species, quadrilaterals, and parallel straight lines.
 
 .. _I.def:
 

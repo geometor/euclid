@@ -1,3 +1,5 @@
+"""Extract person and topic keyword lists from Heath's OCR index text files."""
+
 import re
 import glob
 import os
@@ -14,7 +16,8 @@ OUTPUT_DIR = "resources/heath/index"
 PEOPLE_FILE = os.path.join(OUTPUT_DIR, "people.yaml")
 TOPICS_FILE = os.path.join(OUTPUT_DIR, "topics.yaml")
 
-def clean_line(line):
+def clean_line(line: str) -> str:
+    """Clean OCR noise, page numbers, and spaced letters from a raw index line."""
     # Remove page numbers and volume refs (e.g., "I. 338-9", "1. 148")
     # This is an aggressive regex to kill number sequences
     line = re.sub(r'(I|II|III|1|l)\.\s*[\d\s\.,\-n]+', ' ', line)
@@ -28,14 +31,15 @@ def clean_line(line):
 
     # Recombine spaced letters (e.g. "S i d e" -> "Side")
     # Look for patterns of 3+ letters separated by single spaces
-    def recombine(match):
+    def recombine(match: re.Match[str]) -> str:
         return match.group(0).replace(" ", "")
         
     line = re.sub(r'\b([A-Za-z]\s){2,}[A-Za-z]\b', recombine, line)
     
     return line.strip()
 
-def is_person(term):
+def is_person(term: str) -> bool:
+    """Return True if an extracted index term heuristically matches a person name."""
     # Heuristics for people
     # 1. "Name, Initials." or "Name, Name"
     if re.match(r'^[A-Z][a-z]+,\s[A-Z].*', term):
@@ -74,7 +78,8 @@ from collections import Counter
 
 # ... (clean_line, is_person remain)
 
-def merge_similar_terms(term_counts, threshold=0.85):
+def merge_similar_terms(term_counts: Counter[str], threshold: float = 0.85) -> dict[str, int]:
+    """Deduplicate near-identical OCR index terms above a similarity threshold."""
     # Bucket by first character to speed up
     buckets = {}
     for term in term_counts:
@@ -112,7 +117,8 @@ def merge_similar_terms(term_counts, threshold=0.85):
                 
     return merged
 
-def extract():
+def extract() -> None:
+    """Parse Heath OCR index files and write deduplicated people and topics YAML files."""
     people_counts = Counter()
     topics_counts = Counter()
     

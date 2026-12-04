@@ -42,6 +42,14 @@ def register_greek_book_track(label: str = GREEK_TRACK_LABEL) -> None:
 
     book._AUX_TRACK_BASENAMES.add("el")
     book._AUX_TRACK_BASENAMES.add("greek")
+    if (
+        hasattr(book, "_COMPANION_AUTO_TOCTREE_STEMS")
+        and "greek" not in book._COMPANION_AUTO_TOCTREE_STEMS
+    ):
+        book._COMPANION_AUTO_TOCTREE_STEMS = (
+            *book._COMPANION_AUTO_TOCTREE_STEMS,
+            "greek",
+        )
     el_aux_re = re.compile(r"^.+[._-]el$")
     if not any(p.pattern == el_aux_re.pattern for p in book._AUX_TRACK_PATTERNS):
         book._AUX_TRACK_PATTERNS.append(el_aux_re)

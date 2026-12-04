@@ -5,6 +5,7 @@
 :book: Protheoria
 :folio: Menge 234–256
 :tracks: English: index | Greek: greek | Summary: summary | Notes: notes
+:excerpt: Marinus of Neapolis's fifth-century philosophical introduction (§§ 1–18) examining the four ancient definitions of the given (ordered, known, procurable, rational) and establishing that givenness unites cognition with constructibility.
 
 .. _data-unit-0-en:
 .. _marinus-protheoria:

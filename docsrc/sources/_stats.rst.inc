@@ -15,26 +15,26 @@
    * - :doc:`Euclid's Data </data/index>`
      - ca. 300 BCE
      - —
-     - 111
+     - 110
      - EN · Summary · Notes
      - —
      - —
-     - 2762
+     - 2176
    * - :doc:`The Thirteen Books of Euclid's Elements </heath/index>`
      - ca. 300 BCE
-     - 1438
-     - 510
-     - EN
+     - 550
+     - 509
+     - EN · Summary
      - 831
      - —
-     - 47437
+     - 52494
    * - **Total**
      - —
-     - **1438**
-     - **621**
+     - **550**
+     - **619**
      - —
      - **831**
      - **—**
-     - **50199**
+     - **54670**
 
-**Apparatus Registry:** :doc:`Sources </sources/index>` (2) · :doc:`Bibliography </bibliography/index>` (103) · :doc:`People </people/index>` (6)
+**Apparatus Registry:** :doc:`Sources </sources/index>` (2) · :doc:`Bibliography </bibliography/index>` (103) · :doc:`People </people/index>` (199)

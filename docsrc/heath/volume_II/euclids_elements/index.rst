@@ -6,6 +6,7 @@
 :folio: 0001
 :page: i
 :pages: i, ii, iii, iv
+:excerpt: Title page and edition frontmatter for Volume II of Heath's 1926 revised translation covering Books III through IX.
 
 .. _VolII.frontmatter:
 

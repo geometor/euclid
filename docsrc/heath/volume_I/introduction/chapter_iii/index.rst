@@ -7,6 +7,7 @@
 :folio: 0033
 :page: 19
 :pages: 19, 20, 21, 22, 23, 24, 25, 26, 27, 28
+:excerpt: Testimonies and surviving fragments of ancient Greek commentators on the Elements other than Proclus, including Heron, Porphyry, Pappus, Simplicius, and Geminus.
 
 .. _Intro.III:
 

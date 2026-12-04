@@ -6,6 +6,7 @@
 :folio: 0013
 :page: xi
 :pages: xi, xii
+:excerpt: Printed table of contents for Volume I covering the nine-chapter Introduction, Books I and II, Excursuses I–II, and the Greek and English indices.
 
 .. _VolI.contents:
 

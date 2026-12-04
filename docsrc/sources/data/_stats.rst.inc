@@ -13,10 +13,10 @@
      - Bindings
    * - ca. 300 BCE
      - —
-     - 111
+     - 110
      - EN · Summary · Notes
      - —
      - —
-     - 2762
+     - 2176
 
 **Canonical IDs:** ``D.protheoria`` … ``D.94`` (110 units)

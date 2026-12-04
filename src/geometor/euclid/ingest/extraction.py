@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 
 from geometor.euclid.ingest.config import PDF_BASE_DIR, EXTRACTED_DIR
 def ensure_dir(path: Path) -> None:
+    """Create ``path`` and its parent directories if they do not exist."""
     path.mkdir(parents=True, exist_ok=True)
 
 def extract_volume(vol_key: str, relative_path: str) -> None:

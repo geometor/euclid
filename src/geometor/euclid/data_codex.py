@@ -15,101 +15,92 @@ from typing import Any
 
 @dataclass(frozen=True)
 class DataDefinitionEntry:
-    """Structured record for one of the 15 Definitions of Euclid's *Data*.
-
-    Attributes:
-        id: Canonical identifier (``D.def.1`` through ``D.def.15``).
-        number: Sequential integer index (1 through 15).
-        greek_numeral: Milesian Greek numeral header in Menge (1896).
-        menge_page: Page number in Menge's 1896 Teubner edition.
-        simson_id: Corresponding definition identifier in Simson (1762/1806).
-        authentic: Whether Menge prints the definition outside editorial brackets.
-        category: Epistemic/geometric category of givenness.
-        greek_text: Polytonic Greek text from Menge (1896).
-        english_text: Public-domain / literal English translation.
-        functional_form: Algebraic or constructive predicate specification.
-    """
+    """Structured record for one of the 15 Definitions of Euclid's *Data*."""
 
     id: str
+    """Canonical identifier (``D.def.1`` through ``D.def.15``)."""
     number: int
+    """Sequential integer index (1 through 15)."""
     greek_numeral: str
+    """Milesian Greek numeral header in Menge (1896)."""
     menge_page: int
+    """Page number in Menge's 1896 Teubner edition."""
     simson_id: str
+    """Corresponding definition identifier in Simson (1762/1806)."""
     authentic: bool
+    """Whether Menge prints the definition outside editorial brackets."""
     category: str
+    """Epistemic/geometric category of givenness."""
     greek_text: str
+    """Polytonic Greek text from Menge (1896)."""
     english_text: str
+    """Public-domain / literal English translation."""
     functional_form: str
+    """Algebraic or constructive predicate specification."""
 
 
 @dataclass(frozen=True)
 class DataPropositionEntry:
-    """Structured record for one of the 94 Propositions of Euclid's *Data*.
-
-    Attributes:
-        id: Canonical identifier (``D.1`` through ``D.94``).
-        number: Sequential integer index in Menge (1896) (1 through 94).
-        greek_numeral: Milesian Greek numeral header in Menge (1896).
-        unit: Thematic unit number (1 through 6).
-        unit_slug: Directory slug in ``docsrc/data/``.
-        menge_page: Starting page in Menge's 1896 Teubner edition.
-        simson_id: Corresponding proposition identifier in Simson (1762/1806).
-        greek_enunciation: Polytonic Greek enunciation from Menge (1896).
-        english_enunciation: Public-domain / literal English enunciation.
-        given: Tuple of typed input hypotheses.
-        determined: Tuple of typed output determinations.
-        functional_signature: Compact ``Given(...) -> Determined(...)`` signature.
-        data_deps: Tuple of internal *Data* dependencies (``D.def.*``, ``D.*``).
-        elements_deps: Tuple of *Elements* dependencies (``I.1``–``VI.33``, etc.).
-        g_index_deps: Tuple of ``geometor/elements`` G-Index identifiers.
-        pappus_refs: Tuple of cross-references to Pappus's *Synagoge* Book VII.
-        petersen_methods: Tuple of Julius Petersen locus/transformation tags.
-        altshiller_court_refs: Tuple of Nathan Altshiller-Court *College Geometry* loci.
-        computational_primitive: Modern ``geometor.model`` / solver interpretation.
-    """
+    """Structured record for one of the 94 Propositions of Euclid's *Data*."""
 
     id: str
+    """Canonical identifier (``D.1`` through ``D.94``)."""
     number: int
+    """Sequential integer index in Menge (1896) (1 through 94)."""
     greek_numeral: str
+    """Milesian Greek numeral header in Menge (1896)."""
     unit: int
+    """Thematic unit number (1 through 6)."""
     unit_slug: str
+    """Directory slug in ``docsrc/data/``."""
     menge_page: int
+    """Starting page in Menge's 1896 Teubner edition."""
     simson_id: str
+    """Corresponding proposition identifier in Simson (1762/1806)."""
     greek_enunciation: str
+    """Polytonic Greek enunciation from Menge (1896)."""
     english_enunciation: str
+    """Public-domain / literal English enunciation."""
     given: tuple[str, ...]
+    """Tuple of typed input hypotheses."""
     determined: tuple[str, ...]
+    """Tuple of typed output determinations."""
     functional_signature: str
+    """Compact ``Given(...) -> Determined(...)`` signature."""
     data_deps: tuple[str, ...]
+    """Tuple of internal *Data* dependencies (``D.def.*``, ``D.*``)."""
     elements_deps: tuple[str, ...]
+    """Tuple of *Elements* dependencies (``I.1``–``VI.33``, etc.)."""
     g_index_deps: tuple[str, ...]
+    """Tuple of ``geometor/elements`` G-Index identifiers."""
     pappus_refs: tuple[str, ...]
+    """Tuple of cross-references to Pappus's *Synagoge* Book VII."""
     petersen_methods: tuple[str, ...]
+    """Tuple of Julius Petersen locus/transformation tags."""
     altshiller_court_refs: tuple[str, ...]
+    """Tuple of Nathan Altshiller-Court *College Geometry* loci."""
     computational_primitive: str
+    """Modern ``geometor.model`` / solver interpretation."""
 
 
 @dataclass(frozen=True)
 class DataConcordance:
-    """Complete parsed concordance for Euclid's *Data* (*Δεδομένα*).
-
-    Attributes:
-        title: English title of the codex.
-        greek_title: Polytonic Greek title of the treatise.
-        edition_greek: Bibliographic description of the Greek base text.
-        edition_english: Bibliographic description of the English translation track.
-        units: Tuple of unit metadata dictionaries (Units 0 through 6).
-        definitions: Tuple of all 15 ``DataDefinitionEntry`` records.
-        propositions: Tuple of all 94 ``DataPropositionEntry`` records.
-    """
+    """Complete parsed concordance for Euclid's *Data* (*Δεδομένα*)."""
 
     title: str
+    """English title of the codex."""
     greek_title: str
+    """Polytonic Greek title of the treatise."""
     edition_greek: str
+    """Bibliographic description of the Greek base text."""
     edition_english: str
+    """Bibliographic description of the English translation track."""
     units: tuple[dict[str, Any], ...]
+    """Tuple of unit metadata dictionaries (Units 0 through 6)."""
     definitions: tuple[DataDefinitionEntry, ...]
+    """Tuple of all 15 ``DataDefinitionEntry`` records."""
     propositions: tuple[DataPropositionEntry, ...]
+    """Tuple of all 94 ``DataPropositionEntry`` records."""
 
 
 def default_data_resources_dir() -> Path:

@@ -7,9 +7,12 @@ Thin wrapper around `photon_platform.publish.folio_review.app` defaulting to
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Optional
+from typing import TYPE_CHECKING, Optional
 
 from photon_platform.publish.folio_review.app import create_app as _publish_create_app, main as _publish_main
+
+if TYPE_CHECKING:
+    from flask import Flask
 
 
 def _default_heath_root() -> Path:
@@ -21,7 +24,7 @@ def create_app(
     root_dir: Optional[Path] = None,
     project_title: Optional[str] = "GEOMETOR Euclid",
     edition_label: Optional[str] = "Heath",
-):
+) -> Flask:
     """Create and configure the Flask review application for Euclid."""
     return _publish_create_app(
         root_dir=root_dir or _default_heath_root(),

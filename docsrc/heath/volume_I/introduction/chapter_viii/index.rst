@@ -7,6 +7,7 @@
 :folio: 0105
 :page: 91
 :pages: 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113
+:excerpt: Chronological bibliography of the principal Latin, Greek, and vernacular translations and printed editions of Euclid from Adelard of Bath and Campanus through Commandinus, Simson, and Heiberg.
 
 .. _Intro.VIII:
 

@@ -8,6 +8,7 @@
 :page: 101
 :pages: 101, 102
 :dependencies: I.def.4, I.def.22, X.def.1, X.def.3
+:excerpt: Euclid's second set of Book X definitions classifying the six species of binomial straight lines according to commensurability with an assigned rational line.
 
 .. _X.def.ii:
 

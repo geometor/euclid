@@ -6,6 +6,7 @@
 :folio: 0003
 :page: v
 :pages: v, vi
+:excerpt: Printed table of contents for Volume III indexing Books X–XIII, the Appendix on Hypsicles's Book XIV and Book XV, and the General Indices to all three volumes.
 
 .. _VolIII.contents:
 

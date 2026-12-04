@@ -8,6 +8,7 @@
 :page: 154
 :pages: 154, 155
 :dependencies: I.def.1, I.def.4, I.def.8, I.def.10, I.def.15, I.def.16
+:excerpt: The five constructive and incidence postulates of Euclidean plane geometry, from drawing lines and circles to the equality of right angles and the celebrated Fifth (Parallel) Postulate.
 
 .. _I.post:
 

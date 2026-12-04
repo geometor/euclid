@@ -30,7 +30,7 @@ Specimen Pages
 --------------
 
 * :doc:`COMMON NOTIONS. </heath/volume_I/book_i/common_notions/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`People </heath/people/index>` — Opening unit of the compiled Book Codex.
+* :doc:`People </people/index>` — Unified prosopographical directory across the *Elements* and *Data*.
 
 Primary Witnesses & Critical Editions
 -------------------------------------

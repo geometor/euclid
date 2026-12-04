@@ -6,6 +6,7 @@
 :pages: 512, 513, 514, 515, 516, 517, 518, 519, 520
 :folio: 0516
 :page: 512
+:excerpt: Heath's appendix presenting the contents of the so-called Book XIV by Hypsicles of Alexandria (comparing the dodecahedron and icosahedron in the same sphere) and a note on Book XV.
 
 .. _VolIII.appendix:
 
