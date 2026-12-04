@@ -8,6 +8,7 @@
 :page: 370
 :pages: 370
 :dependencies: I.def.4, I.def.10, I.def.17
+:excerpt: Euclid's two Book II definitions of a rectangle contained by two perpendicular straight lines and the L-shaped gnomon formed by complements around a parallelogram diagonal.
 
 .. _II.def:
 

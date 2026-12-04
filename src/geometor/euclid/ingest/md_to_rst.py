@@ -53,7 +53,7 @@ _OPENERS = set(" \t\n([{\"“‘—–-/>:")
 _CLOSERS = set(" \t\n.,;:!?)]}\"”’—–-/<")
 
 
-def _normalize_roman(val: Any) -> str:
+def _normalize_roman(val: object) -> str:
     """Normalize integer or string volume/book identifiers (e.g. 8 -> VIII)."""
     s = str(val or "").strip()
     return _INT_TO_ROMAN.get(s, s)
@@ -437,8 +437,10 @@ def convert_inline(text: str, book: str = "I", is_notes: bool = False) -> str:
 
 
 def _normalize_multiline_inline_tags(raw_text: str) -> str:
-    """Collapse newlines inside inline <strong>, <em>, <i>, and <span class="justification"> tags
-    so line-block splitting does not sever opening and closing tags across lines."""
+    """Collapse newlines inside inline HTML emphasis and justification tags.
+
+    Prevents line-block splitting from severing opening and closing tags across lines.
+    """
 
     def _collapse_ws(match: re.Match) -> str:
         open_tag, inner, close_tag = match.group(1), match.group(2), match.group(3)

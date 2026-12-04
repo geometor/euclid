@@ -27,7 +27,8 @@ from photon_platform.publish.folio_review.scanner import (
 class FolioScanner(_PublishFolioScanner):
     """FolioScanner defaulting to `resources/heath` in `geometor.euclid`."""
 
-    def __init__(self, root_dir: Optional[Path] = None):
+    def __init__(self, root_dir: Optional[Path] = None) -> None:
+        """Initialize the folio scanner defaulting to ``resources/heath``."""
         if root_dir is None:
             workspace_root = Path(__file__).resolve().parents[4]
             root_dir = workspace_root / "resources" / "heath"

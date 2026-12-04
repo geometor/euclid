@@ -6,6 +6,7 @@
 :folio: 0435
 :page: 421
 :pages: 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432
+:excerpt: Subject and name index for Heath's Introduction, Books I–II, and Excursuses in Volume I.
 
 .. _VolI.index.english:
 

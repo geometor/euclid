@@ -6,6 +6,7 @@
 :folio: 0525
 :page: 521
 :pages: 521, 522, 523, 524, 525, 526
+:excerpt: Cumulative alphabetical index of Greek mathematical words and technical expressions across all three volumes of Heath's Elements.
 
 .. _VolIII.index.greek:
 

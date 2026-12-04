@@ -94,26 +94,30 @@ def test_data_apparatus_registries_and_elements_targets() -> None:
 
 
 def test_data_codex_four_track_rst_files_and_anchors() -> None:
-    """Ensure all 448 canonical atomic RST files and all 218 bilingual RST anchors exist in docsrc/data."""
+    """Ensure all 449 canonical atomic RST files and all 218 bilingual RST anchors exist in docsrc/data."""
     conc = load_data_concordance()
     rst_files = sorted(DATA_DOCSRC.rglob("*.rst"))
-    assert len(rst_files) == 470
+    assert len(rst_files) == 449
 
     for root_file in (
         "index.rst",
+        "summary.rst",
         "title-el.rst",
         "concordance.rst",
-        "bibliography.rst",
-        "people/index.rst",
         "glossary.rst",
         "protheoria/index.rst",
         "protheoria/greek.rst",
         "protheoria/summary.rst",
         "protheoria/notes.rst",
         "definitions/index.rst",
+        "definitions/summary.rst",
         "propositions/index.rst",
+        "propositions/summary.rst",
     ):
         assert (DATA_DOCSRC / root_file).is_file(), f"Missing {root_file}"
+
+    assert (REPO_ROOT / "docsrc" / "people" / "index.rst").is_file()
+    assert (REPO_ROOT / "docsrc" / "bibliography" / "index.rst").is_file()
 
     for d in conc.definitions:
         d_dir = DATA_DOCSRC / "definitions" / f"{d.number:02d}"
@@ -209,6 +213,19 @@ def test_sphinx_greek_track_registration_preserves_heath_tracks(tmp_path: Path) 
             env, "heath/volume_I/book_i/propositions/0001-en"
         )
         assert [t["key"] for t in heath_tracks] == ["en", "notes"]
+        assert "greek" in book._COMPANION_AUTO_TOCTREE_STEMS
+
+        class _DummyApp:
+            class _Env:
+                srcdir = str(REPO_ROOT / "docsrc")
+
+            env = _Env()
+
+        src_buf = [(DATA_DOCSRC / "propositions" / "01" / "index.rst").read_text(encoding="utf-8")]
+        book.inject_companion_tracks_toctree(_DummyApp(), "data/propositions/01/index", src_buf)
+        assert "   greek\n" in src_buf[0]
+        assert "   summary\n" in src_buf[0]
+        assert "   notes\n" in src_buf[0]
 
     # Verify offline-safe local intersphinx helper drops None remote targets
     fake_proj = tmp_path / "euclid"

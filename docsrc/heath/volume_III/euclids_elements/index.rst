@@ -6,6 +6,7 @@
 :folio: 0001
 :page: iv
 :pages: iv
+:excerpt: Title page and edition frontmatter for Volume III of Heath's 1926 revised translation covering Books X–XIII and the Appendix on Books XIV–XV.
 
 .. _VolIII.frontmatter:
 

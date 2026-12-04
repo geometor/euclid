@@ -8,6 +8,7 @@
 :page: 10
 :pages: 10
 :dependencies: I.def.4, I.def.19, I.def.22, V.def.1, X.def.1
+:excerpt: Euclid's first four Book X definitions distinguishing magnitudes commensurable in length, commensurable in square only, rational, and irrational straight lines and areas.
 
 .. _X.def:
 

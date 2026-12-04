@@ -6,6 +6,7 @@
 :folio: 0005
 :page: v
 :pages: v, vi
+:excerpt: Printed table of contents for Volume II indexing Books III–IX alongside the Greek and English indices.
 
 .. _VolII.contents:
 

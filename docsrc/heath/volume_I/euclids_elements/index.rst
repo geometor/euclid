@@ -6,6 +6,7 @@
 :pages: ii, iv, vi
 :folio: 0001
 :page: ii
+:excerpt: Title page, Cambridge University Press frontispiece facsimile of the Bodleian MS. D'Orville 301, and edition notice for Volume I of Heath's 1926 revised translation.
 
 .. _VolI.frontmatter:
 

@@ -6,6 +6,7 @@
 :folio: 0437
 :page: 431
 :pages: 431, 432, 433, 434, 435, 436
+:excerpt: Subject and name index for Books III through IX in Volume II of Heath's edition.
 
 .. _VolII.index.english:
 

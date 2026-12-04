@@ -8,6 +8,7 @@
 :page: 1
 :pages: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 :dependencies: I.47
+:excerpt: Heath's introductory survey of the Pythagorean discovery of irrationals, Theaetetus's classification, and the algebraic structure of the thirteen irrational straight lines of Book X.
 
 .. _X.intro:
 

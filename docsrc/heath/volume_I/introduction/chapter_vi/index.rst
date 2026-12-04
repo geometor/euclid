@@ -7,6 +7,7 @@
 :folio: 0078
 :page: 64
 :pages: 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74
+:excerpt: Classification and authorship of the Byzantine Greek scholia on the Elements (Scholia Vaticana and Vindobonensia) tracing marginalia back to Proclus, Pappus, and ancient sources.
 
 .. _Intro.VI:
 

@@ -12,11 +12,13 @@
      - Plates
      - Bindings
    * - ca. 300 BCE
-     - 1438
-     - 510
-     - EN
+     - 550
+     - 509
+     - EN · Summary
      - 831
      - —
-     - 47437
+     - 52494
+
+**Folio Breakdown:** 520 body · 4 frontmatter · 26 backmatter (1438 transcribed)
 
 **Canonical IDs:** ``I.cn`` … ``VolIII.index.greek`` (509 units)

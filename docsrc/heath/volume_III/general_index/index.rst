@@ -6,6 +6,7 @@
 :folio: 0531
 :page: 527
 :pages: 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546
+:excerpt: Cumulative general subject and proper-name index spanning Volumes I, II, and III of Heath's critical edition.
 
 .. _VolIII.index.general:
 

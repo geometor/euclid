@@ -6,6 +6,7 @@
 :folio: 0433
 :page: 419
 :pages: 419, 420
+:excerpt: Alphabetical index of Greek mathematical terminology, technical verbs, and grammatical idioms discussed in Volume I of Heath's commentary.
 
 .. _VolI.index.greek:
 

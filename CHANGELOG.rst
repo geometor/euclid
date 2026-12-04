@@ -3,6 +3,14 @@ changelog
 
 :project: geometor.euclid
 
+0.4.5
+-----
+*2026-12-03*
+
+- Unified all 199 person entries under ``docsrc/people/`` and retired duplicate book-local ``docsrc/data/people/`` and ``docsrc/heath/people/`` directories.
+- Resolved all 11 strict Book Codex audit issues across ``docsrc/data/`` and ``docsrc/heath/`` (removed duplicate ``.. toctree::`` entries alongside ``.. collection::``, relocated manual tables/outlines from ``data/definitions/index.rst`` and ``data/propositions/index.rst`` into ``summary.rst`` tracks, added plain-text ``:excerpt:`` metadata to all 61 container/section units, and added universal ``summary.rst`` tracks across all 543 book nodes).
+- Added canonical ``resources/heath/structure_map.json`` preserving the native three-volume scan hierarchy (1,438 scans across 550 canonical folio stems) while cleaning 81 uncropped false-positive CV graphic entries and tagging 19 index text-column crops, wired deterministic ``src/geometor/euclid/assemble.py`` (``EDITION_SLUG = "heath"``), and added ``tests/test_assemble.py``.
+
 0.4.4
 -----
 *2026-11-15*

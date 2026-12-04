@@ -2,7 +2,8 @@
 
 # from .app import run
 
-def main():
+def main() -> None:
+    """Run the default geometor.euclid CLI entry point."""
     print("The geometor.euclid application entry point is currently under construction.")
 
 if __name__ == "__main__":

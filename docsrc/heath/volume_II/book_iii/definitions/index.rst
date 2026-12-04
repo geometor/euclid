@@ -8,6 +8,7 @@
 :page: 1
 :pages: 1, 2
 :dependencies: I.def.1, I.def.3, I.def.4, I.def.8, I.def.10, I.def.14, I.def.15, I.def.16, I.def.17
+:excerpt: Euclid's eleven Book III definitions of equal circles, tangency, chord distance from the centre, circular segments, angles in segments, and circular sectors.
 
 .. _III.def:
 

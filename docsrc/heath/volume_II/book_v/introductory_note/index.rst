@@ -7,6 +7,7 @@
 :folio: 0118
 :page: 112
 :pages: 112, 113
+:excerpt: Heath's historical introduction attributing Book V's general theory of proportion for commensurable and incommensurable magnitudes to Eudoxus of Cnidus.
 
 .. _V.intro:
 

@@ -6,6 +6,7 @@
 :folio: 0433
 :page: 427
 :pages: 427, 428, 429, 430
+:excerpt: Alphabetical index of Greek geometric, proportional, and arithmetical terminology discussed in Volume II.
 
 .. _VolII.index.greek:
 

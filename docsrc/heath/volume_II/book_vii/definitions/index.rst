@@ -8,6 +8,7 @@
 :page: 277
 :pages: 277, 278
 :dependencies: V.def.1, V.def.6, VII.def.1, VII.def.2, VII.def.3, VII.def.4, VII.def.5, VII.def.6, VII.def.7, VII.def.15
+:excerpt: Euclid's twenty-two arithmetical definitions introducing unit, number, part, multiple, even and odd, prime and composite numbers, plane and solid numbers, and perfect numbers.
 
 .. _VII.def:
 
