@@ -1,7 +1,7 @@
 :canonical_id: VII
 :volume: II
 :book: VII
-:type: book
+:type: section
 :title: Book VII
 :order: 7
 :breadcrumb_title: Book VII

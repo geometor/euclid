@@ -1,7 +1,7 @@
 :canonical_id: VIII
 :volume: II
 :book: VIII
-:type: book
+:type: section
 :title: Book VIII
 :order: 8
 :breadcrumb_title: Book VIII

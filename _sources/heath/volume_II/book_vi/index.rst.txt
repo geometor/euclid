@@ -1,7 +1,7 @@
 :canonical_id: VI
 :volume: II
 :book: VI
-:type: book
+:type: section
 :title: Book VI
 :order: 6
 :breadcrumb_title: Book VI

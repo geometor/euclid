@@ -1,7 +1,7 @@
 :canonical_id: III
 :volume: II
 :book: III
-:type: book
+:type: section
 :title: Book III
 :order: 3
 :breadcrumb_title: Book III

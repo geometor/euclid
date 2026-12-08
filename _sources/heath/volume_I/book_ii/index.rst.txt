@@ -1,7 +1,7 @@
 :canonical_id: II
 :volume: I
 :book: II
-:type: book
+:type: section
 :title: Book II
 :order: 2
 :breadcrumb_title: Book II

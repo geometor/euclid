@@ -1,7 +1,7 @@
 :canonical_id: XIII
 :volume: III
 :book: XIII
-:type: book
+:type: section
 :title: Book XIII
 :order: 13
 :breadcrumb_title: Book XIII

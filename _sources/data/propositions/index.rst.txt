@@ -1,5 +1,5 @@
 :order: 2
-:type: book
+:type: section
 :layout: book
 :canonical_id: D.prop
 :breadcrumb_title: Propositions

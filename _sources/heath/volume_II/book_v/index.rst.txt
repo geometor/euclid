@@ -1,7 +1,7 @@
 :canonical_id: V
 :volume: II
 :book: V
-:type: book
+:type: section
 :title: Book V
 :order: 5
 :breadcrumb_title: Book V

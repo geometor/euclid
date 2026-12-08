@@ -11,20 +11,12 @@
 The Thirteen Books of Euclid's Elements — Sources & Build
 =========================================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read The Thirteen Books of Euclid's Elements </heath/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read The Thirteen Books of Euclid's Elements </heath/index>`
 
 The Journey
 -----------
 
-*The Thirteen Books of Euclid's Elements* is transcribed directly from Public Domain archival scans indexed in ``resources/heath/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/heath/`` compile into synchronized reading tracks (EN) with bottom-bar folio links and GitHub provenance tables.
-* **Calibrated Vector Diagrams** — Geometric figures are rendered as interactive ``.euclid-graphic`` SVGs linked directly to the text through inline ``:g:``/``:eq:`` semantic bindings.
-
-.. include:: _stats.rst.inc
+*The Thirteen Books of Euclid's Elements* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

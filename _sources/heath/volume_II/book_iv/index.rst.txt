@@ -1,7 +1,7 @@
 :canonical_id: IV
 :volume: II
 :book: IV
-:type: book
+:type: section
 :title: Book IV
 :order: 4
 :breadcrumb_title: Book IV
