@@ -17,6 +17,7 @@
 :kicker: Bilingual Edition · Menge 1896 & Simson 1806 · 15 Definitions · 94 Propositions
 :description: Euclid's companion treatise to the Elements and the gateway to the ancient Treasury of Analysis, establishing when magnitudes, ratios, angles.
 :card_image: _static/figures/data_08_functional_dag.svg
+:media_style: vector
 
 .. _euclid-data-codex:
 
@@ -55,6 +56,7 @@ Scholarly Apparatus
 For biographical profiles and critical editions across both *Elements* and *Data*, see the unified :doc:`People </people/index>` directory and :doc:`Bibliography </bibliography/index>`.
 
 .. toctree::
+   :hidden:
    :maxdepth: 1
 
    concordance

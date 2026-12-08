@@ -1,7 +1,7 @@
 :canonical_id: IX
 :volume: II
 :book: IX
-:type: book
+:type: section
 :title: Book IX
 :order: 9
 :breadcrumb_title: Book IX

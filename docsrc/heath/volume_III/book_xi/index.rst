@@ -1,7 +1,7 @@
 :canonical_id: XI
 :volume: III
 :book: XI
-:type: book
+:type: section
 :title: Book XI
 :order: 11
 :breadcrumb_title: Book XI

@@ -1,7 +1,7 @@
 :canonical_id: XII
 :volume: III
 :book: XII
-:type: book
+:type: section
 :title: Book XII
 :order: 12
 :breadcrumb_title: Book XII
