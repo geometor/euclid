@@ -6,7 +6,7 @@
 :breadcrumb_title: Elements
 :title: Elements
 :book_title: The Thirteen Books of Euclid's Elements
-:book_subtitle: Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)
+:book_subtitle: Translated from the Text of Heiberg with Introduction and Commentary
 :author: Euclid of Alexandria
 :publisher: Cambridge University Press / Dover Publications
 :year: -300
@@ -18,7 +18,6 @@
 :card_image: heath/volume_I/book_i/propositions/47/0363.g1.svg
 :featured_image: volume_I/book_i/propositions/01/0255.g1.svg
 :featured_image_alt: Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line
-:media_style: vector
 
 .. _heath-edition:
 
@@ -46,7 +45,6 @@ Scholarly Apparatus
 For biographical profiles and primary-source editions across both *Elements* and *Data*, see the unified :doc:`People </people/index>` directory and :doc:`Bibliography </bibliography/index>`.
 
 .. toctree::
-   :hidden:
    :maxdepth: 1
 
    glossary
